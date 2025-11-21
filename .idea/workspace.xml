@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fd373b05-328d-417e-b11c-619461e3e51b" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="ProjectId" id="2AZKSihtq7aueDlE3x2HthfwKcP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\verstka\KITE\First-Track\common\js" />
+      <recent name="E:\verstka\KITE\x2\common\js" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\verstka\KITE\First-Track\common\css" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fd373b05-328d-417e-b11c-619461e3e51b" name="Default Changelist" comment="" />
+      <created>1655211669019</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1655211669019</updated>
+      <workItem from="1655211670046" duration="6549000" />
+      <workItem from="1655273818808" duration="25060000" />
+      <workItem from="1655370514044" duration="683000" />
+      <workItem from="1655383201262" duration="4310000" />
+      <workItem from="1655459723531" duration="28000" />
+      <workItem from="1655726678095" duration="9800000" />
+      <workItem from="1655801365682" duration="10103000" />
+      <workItem from="1655882035563" duration="1067000" />
+      <workItem from="1656677532984" duration="8237000" />
+      <workItem from="1656750556116" duration="18535000" />
+      <workItem from="1656926130702" duration="13664000" />
+      <workItem from="1657005921542" duration="3641000" />
+      <workItem from="1657091937696" duration="14321000" />
+      <workItem from="1657136338014" duration="1355000" />
+      <workItem from="1657539207021" duration="1038000" />
+      <workItem from="1657637776070" duration="1793000" />
+      <workItem from="1657707208098" duration="143000" />
+      <workItem from="1657803023791" duration="672000" />
+      <workItem from="1657814368079" duration="645000" />
+      <workItem from="1657890095977" duration="58000" />
+      <workItem from="1658140355810" duration="431000" />
+      <workItem from="1658147590990" duration="7000" />
+      <workItem from="1658152660974" duration="68000" />
+      <workItem from="1658489497200" duration="34000" />
+      <workItem from="1658511826171" duration="1400000" />
+      <workItem from="1658564567085" duration="7000" />
+      <workItem from="1658772660310" duration="1221000" />
+      <workItem from="1658821785951" duration="43000" />
+      <workItem from="1659952846067" duration="440000" />
+      <workItem from="1675180623901" duration="3538000" />
+      <workItem from="1675244885204" duration="1362000" />
+      <workItem from="1682607751610" duration="1458000" />
+      <workItem from="1723117893578" duration="630000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="859" y="308" width="840" height="1034" key="search.everywhere.popup" timestamp="1675181080937">
+      <screen x="0" y="0" width="2560" height="1400" />
+    </state>
+    <state x="859" y="308" width="840" height="1034" key="search.everywhere.popup/-1920.363.1920.1040/0.0.2560.1400@0.0.2560.1400" timestamp="1675181080937" />
+  </component>
+</project>

@@ -1,0 +1,114 @@
+.faq {
+  background: url("../img/bg-img02.svg") no-repeat 50% 0;
+  color: #fff;
+  padding: 100px 0;
+}
+@media (max-width: 1920px) {
+  .faq {
+    background-size: cover;
+  }
+}
+@media (max-width: 1199px) {
+  .faq {
+    padding: 80px 0;
+  }
+}
+@media (max-width: 739px) {
+  .faq {
+    padding: 40px 0;
+  }
+}
+.faq-card {
+  background: linear-gradient(101.43deg, rgba(32, 27, 96, 0.49) -5.15%, rgba(32, 27, 96, 0.07) 104.36%);
+  -webkit-box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+          box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 40px 50px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+@media (max-width: 1199px) {
+  .faq-card {
+    padding: 30px;
+  }
+}
+.faq-card--wrap {
+  padding-bottom: 30px;
+}
+.faq-card--wrap:last-child {
+  padding-bottom: 0;
+}
+@media (max-width: 739px) {
+  .faq-card--wrap {
+    padding-bottom: 20px;
+  }
+}
+.faq-card--question {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.2;
+  cursor: pointer;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  color: #67D1FF;
+}
+.faq-card--question .faq-arrow {
+  -webkit-transform: rotate(90deg);
+          transform: rotate(90deg);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+  margin-right: 20px;
+}
+.faq-card--question .faq-arrow svg path {
+  fill: #67D1FF;
+}
+.faq-card--question.collapsed {
+  color: #fff;
+}
+.faq-card--question.collapsed .faq-arrow {
+  -webkit-transform: rotate(0);
+          transform: rotate(0);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.faq-card--question.collapsed .faq-arrow svg path {
+  fill: #fff;
+}
+.faq-card--question-title {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.faq-card--question-title:hover {
+  color: #67D1FF;
+}
+.faq-card--question-title:hover .faq-arrow {
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+  margin-right: 20px;
+}
+.faq-card--question-title:hover .faq-arrow svg path {
+  fill: #67D1FF;
+}
+@media (max-width: 1199px) {
+  .faq-card--question {
+    font-size: 21px;
+  }
+}
+@media (max-width: 767px) {
+  .faq-card--question {
+    font-size: 18px;
+  }
+}
+.faq-card--answer {
+  padding-top: 20px;
+  padding-left: 40px;
+}

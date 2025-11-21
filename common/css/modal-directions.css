@@ -1,0 +1,178 @@
+@media (min-width: 576px) {
+  .modal-directions .modal-dialog {
+    width: 90%;
+    max-width: 90%;
+  }
+}
+@media (min-width: 1200px) {
+  .modal-directions .modal-dialog {
+    width: 1100px;
+    max-width: 1100px;
+  }
+}
+.modal-directions .modal-content {
+  background: url("../img/modal-bg.jpg") no-repeat 50% 50%;
+  background-size: cover;
+  border-radius: 10px;
+}
+.modal-directions .modal-title {
+  text-transform: uppercase;
+  color: #575294;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.21;
+  letter-spacing: 0.2em;
+  padding: 0 10px;
+  -webkit-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+  text-align: center;
+}
+@media (max-width: 991px) {
+  .modal-directions .modal-title {
+    font-size: 24px;
+  }
+}
+@media (max-width: 767px) {
+  .modal-directions .modal-title {
+    font-size: 21px;
+  }
+}
+.modal-directions .modal-header {
+  border-bottom: 1px solid #C5C2EC;
+  padding: 22px 30px 18px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.modal-directions .modal-header .round--wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -ms-flex-wrap: nowrap;
+      flex-wrap: nowrap;
+}
+@media (max-width: 767px) {
+  .modal-directions .modal-header .round--wrap {
+    height: 20px;
+  }
+}
+.modal-directions .modal-header .round {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #C5C2EC;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  line-height: 1;
+  margin-right: 18px;
+}
+.modal-directions .modal-header .round:last-child {
+  margin-right: 0;
+}
+@media (max-width: 991px) {
+  .modal-directions .modal-header {
+    padding: 18px 20px 14px;
+  }
+  .modal-directions .modal-header .round {
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .modal-directions .modal-header {
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+  }
+}
+.modal-directions .modal-body {
+  max-height: 600px;
+  overflow-y: auto;
+  font-size: 18px;
+  line-height: 1.22;
+  color: #333;
+}
+@media (min-width: 768px) {
+  .modal-directions .modal-body {
+    margin-right: 30px;
+    padding: 30px 30px 10px 60px;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar {
+    width: 6px;
+    height: 0;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar-button {
+    background-color: transparent;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar-track-piece {
+    background-color: transparent;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar-thumb {
+    height: 50px;
+    background-color: #C5C2EC;
+    border-radius: 10px;
+  }
+  .modal-directions .modal-body::-webkit-scrollbar-corner {
+    background-color: #999;
+  }
+  .modal-directions .modal-body::-webkit-resizer {
+    background-color: #666;
+  }
+}
+@media (max-width: 767px) {
+  .modal-directions .modal-body {
+    font-size: 16px;
+    padding: 30px 25px 10px;
+    max-height: inherit;
+  }
+}
+.modal-directions .modal-footer {
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border: none;
+  padding: 20px 10px 30px 10px;
+}
+.modal-directions .responsible-list--title {
+  color: #3E3971;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+@media (max-width: 450px) {
+  .modal-directions .modal-header {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  .modal-directions .round--wrap {
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
+  .modal-directions .modal-title {
+    -webkit-box-ordinal-group: 4;
+        -ms-flex-order: 3;
+            order: 3;
+    width: 100%;
+    padding-top: 10px;
+  }
+  .modal-directions .modal-header .close {
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+  }
+}

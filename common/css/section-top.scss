@@ -1,0 +1,218 @@
+.section-top{
+  padding: 40px 0;
+  background: url("../img/top-img.svg") no-repeat 50% 0;
+  @media (max-width: 1920px) {
+    background-size: cover;
+  }
+  &--card{
+    width: 750px;
+    margin: 135px 0 160px 70px;
+    padding: 50px;
+    background: linear-gradient(101.43deg, rgba(255, 255, 255, 0.24) -5.15%, rgba(255, 255, 255, 0.04) 104.36%);
+    box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+    backdrop-filter: blur(8px);
+    border-radius: 24px;
+    border: 1px solid rgba(255,255,255,0.6);
+    color: #fff;
+    &-title{
+      font-weight: 700;
+      font-size: 54px;
+      line-height: 1.22;
+      text-transform: uppercase;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 15px;
+    }
+    &-text{
+      font-size: 24px;
+      padding-bottom: 30px;
+    }
+
+    @media (max-width: 1399px) {
+      margin: 70px 0 100px 70px;
+      &-title{
+        font-size: 45px;
+      }
+    }
+    @media (max-width: 1199px) {
+      &-title{
+        font-size: 40px;
+      }
+      &-text{
+        font-size: 20px;
+      }
+    }
+    @media (max-width: 991px) {
+      width: auto;
+      margin: 15px 0 50px 0px;
+      padding: 30px;
+      &-title{
+        font-size: 30px;
+      }
+      &-text{
+        font-size: 18px;
+      }
+    }
+    @media (max-width: 739px) {
+      margin: 15px 0;
+      &-title{
+        font-size: 25px;
+      }
+      &-text{
+        font-size: 16px;
+      }
+    }
+    @media (max-width: 450px) {
+      margin-bottom: 30px;
+    }
+  }
+  .dop-img01{
+    position: absolute;
+    bottom: 100px;
+    left: calc(50% - 120px);
+    @media (max-width: 1399px) {
+      width: 80px;
+      bottom: 55px;
+      left: calc(50% - 20px);
+    }
+    @media (max-width: 1199px) {
+      left: inherit;
+      right: 50%;
+    }
+    @media (max-width: 991px) {
+      bottom: 20px;
+      width: 50px;
+    }
+    @media (max-width: 739px) {
+      display: none;
+    }
+  }
+  .dop-img02{
+    position: absolute;
+    bottom: -100px;
+    left: calc(50% + 120px);
+    @media (max-width: 1399px) {
+      width: 350px;
+      left: calc(50% + 220px);
+    }
+    @media (max-width: 1199px) {
+      width: 300px;
+      left: inherit;
+      right: 15px;
+    }
+    @media (max-width: 991px) {
+      width: 250px;
+      bottom: -80px;
+    }
+    @media (max-width: 739px) {
+      width: 150px;
+      bottom: -60px;
+    }
+  }
+
+
+  //menu
+  &--wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @media (max-width: 1199px) {
+      align-items: flex-start;
+    }
+  }
+  .menu-top--block {
+    @media (max-width: 1199px) {
+      z-index: 100;
+      position: fixed;
+      right: -100vw;
+      top: 0;
+      height: 100vh;
+      transition: 0.25s;
+      &.active{
+        right: 0;
+      }
+    }
+    @media (max-width: 399px) {
+      width: 100vw;
+    }
+  }
+  .logo-top{
+    flex-shrink: 0;
+    @media (max-width: 1199px) {
+      width: 70px;
+      height: auto;
+    }
+    @media (max-width: 991px) {
+      width: 50px;
+    }
+  }
+  .menu-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    &--link{
+      text-decoration: none;
+      color: #fff;
+      padding: 17px 30px;
+      border: 2px solid transparent;
+      border-radius: 55px;
+      &:hover{
+        color: #67D1FF;
+      }
+      &.active{
+        border-color: #fff;
+        &:hover{
+          color: #fff;
+        }
+      }
+
+    }
+    @media (max-width: 1399px) {
+      &--link{
+        padding: 15px 25px;
+        font-size: 16px;
+      }
+    }
+    @media (max-width: 1199px) {
+      overflow-y: auto;
+      height: 100%;
+      flex-direction: column;
+      background: linear-gradient(101.43deg, rgba(255, 255, 255, 0.24) -5.15%, rgba(255, 255, 255, 0.04) 104.36%);
+      box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+      backdrop-filter: blur(20px);
+      padding: 40px;
+      justify-content: flex-start;
+      margin-bottom: 30px;
+    }
+  }
+  .close-menu {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    z-index: 10;
+    svg{
+      width: 35px;
+      height: auto;
+      path{
+        fill: #fff;
+      }
+    }
+    @media (min-width: 1200px) {
+      display: none;
+    }
+  }
+  .menu-button {
+    cursor: pointer;
+    svg{
+      width: 50px;
+      height: auto;
+      path{
+        fill: #fff;
+      }
+    }
+    @media (min-width: 1200px) {
+      display: none;
+    }
+  }
+}

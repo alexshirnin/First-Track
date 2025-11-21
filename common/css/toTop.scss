@@ -1,0 +1,38 @@
+@media (min-width: 992px) {
+  .toTop {
+    position: fixed;
+    right: 100px;
+    bottom: 10px;
+    cursor: pointer;
+    z-index: 50;
+    display: none;
+    background: linear-gradient(111.14deg, rgba(214, 212, 237, 0.6) -6.32%, rgba(197, 194, 236, 0.2) 105.28%);
+    box-shadow: 0px 10px 20px rgba(32,27,96,0.15);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(214, 212, 237, 0.6);
+    border-radius: 50%;
+    -webkit-transition: 0.25s;
+    transition: 0.25s; }
+  .toTop:hover {
+    background-color: rgba(214, 212, 237, 0.9);
+    -webkit-transition: 0.25s;
+    transition: 0.25s; }
+  .toTop.active {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    -webkit-box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.15);
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.15); } }
+@media (max-width: 991px) {
+  .toTop.active {
+    height: 0;
+    width: 0;
+    display: none; } }

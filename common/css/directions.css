@@ -1,0 +1,215 @@
+.directions-list.nav-pills .nav-link.active, .directions-list.nav-pills .show > .nav-link {
+  background: none;
+  color: #3E3971;
+}
+.directions-list.nav-pills:hover a {
+  color: #333;
+}
+.directions-list.nav-pills .nav-link {
+  border-radius: 0;
+  padding: 0;
+}
+
+.directions {
+  padding: 120px 0;
+}
+@media (max-width: 1199px) {
+  .directions {
+    padding: 80px 0;
+  }
+}
+@media (max-width: 739px) {
+  .directions {
+    padding: 40px 0;
+  }
+}
+.directions .section-title {
+  color: #3E3971;
+}
+.directions .section-title span {
+  color: #8981DB;
+}
+.directions .section-title--wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding-bottom: 20px;
+}
+.directions-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+@media (max-width: 767px) {
+  .directions-wrap {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+.directions-list {
+  border-right: 1px solid #CECACB;
+  padding-right: 60px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+@media (max-width: 991px) {
+  .directions-list {
+    padding-right: 40px;
+  }
+}
+@media (max-width: 767px) {
+  .directions-list {
+    padding-right: 0;
+    border-right: 0;
+    border-bottom: 1px solid #CECACB;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+  }
+}
+.directions-list--point {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #333;
+  margin-bottom: 45px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  cursor: pointer;
+  text-decoration: none;
+}
+@media (max-width: 1199px) {
+  .directions-list--point {
+    font-size: 18px;
+  }
+}
+@media (max-width: 991px) {
+  .directions-list--point {
+    margin-bottom: 35px;
+  }
+}
+@media (max-width: 767px) {
+  .directions-list--point {
+    font-size: 16px;
+    letter-spacing: 0.1em;
+  }
+}
+.directions-list--point:last-child {
+  margin-bottom: 0;
+}
+.directions-list--point.active {
+  color: #575294;
+}
+.directions-list--point.active .directions-list--point-arrow {
+  opacity: 1;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.directions-list--point.active .directions-list--point-arrow svg path {
+  fill: #575294;
+}
+.directions-list--point.active:hover .directions-list--point-arrow svg path {
+  fill: #575294;
+}
+.directions-list--point:hover .directions-list--point-arrow {
+  opacity: 1;
+}
+.directions-list--point:hover .directions-list--point-arrow svg path {
+  fill: #333;
+}
+.directions-list--point-name {
+  padding-right: 60px;
+  -webkit-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+}
+@media (max-width: 991px) {
+  .directions-list--point-name {
+    padding-right: 40px;
+  }
+}
+@media (max-width: 500px) {
+  .directions-list--point-name {
+    padding-right: 20px;
+  }
+}
+.directions-list--point-arrow {
+  margin-right: 18px;
+  opacity: 0;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.directions-list--point-arrow svg path {
+  fill: #333;
+}
+@media (max-width: 500px) {
+  .directions-list--point-arrow {
+    margin-right: 8px;
+  }
+  .directions-list--point-arrow svg {
+    width: 8px;
+    height: auto;
+  }
+}
+.directions-items {
+  padding-left: 60px;
+}
+@media (max-width: 991px) {
+  .directions-items {
+    padding-left: 40px;
+  }
+}
+@media (max-width: 767px) {
+  .directions-items {
+    padding-left: 0;
+  }
+}
+.directions-items--list {
+  -webkit-columns: 2;
+          columns: 2;
+}
+.directions-items--list-point {
+  cursor: pointer;
+  margin-bottom: 30px;
+  color: #333;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.directions-items--list-point:hover {
+  color: #575294;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+@media (max-width: 991px) {
+  .directions-items--list {
+    -webkit-columns: 1;
+            columns: 1;
+  }
+}
+@media (max-width: 767px) {
+  .directions-items--list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  .directions-items--list-point {
+    margin-right: 30px;
+  }
+}

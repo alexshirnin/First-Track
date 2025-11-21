@@ -1,0 +1,131 @@
+body {
+  font-family: 'Commissioner', sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  height: auto;
+  margin: 0 auto;
+  background-color: #fff;
+  line-height: 1.4;
+}
+@media (max-width: 1199px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+strong {
+  font-weight: 700;
+}
+
+a {
+  color: #67D1FF;
+}
+
+.color-dark {
+  color: #2F3641;
+}
+
+.color-white {
+  color: #fff;
+}
+
+.section-btn {
+  font-weight: 500;
+  font-size: 20px;
+  padding: 17px 30px;
+  border-radius: 55px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid transparent;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.section-btn:hover {
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.section-btn.btn-white {
+  color: #575294;
+  background-color: #fff;
+}
+.section-btn.btn-white:hover {
+  -webkit-box-shadow: 0px 4px 20px rgba(32, 27, 96, 0.15);
+          box-shadow: 0px 4px 20px rgba(32, 27, 96, 0.15);
+  color: #201B60;
+}
+.section-btn.btn-purple {
+  color: #fff;
+  background-color: #3E3971;
+}
+.section-btn.btn-purple:hover {
+  background-color: #201B60;
+}
+.section-btn.btn-bordered {
+  color: #201B60;
+  border-color: #201B60;
+}
+.section-btn.btn-bordered:hover {
+  color: #8981DB;
+  border-color: #8981DB;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+@media (max-width: 991px) {
+  .section-btn {
+    font-size: 18px;
+  }
+}
+@media (max-width: 739px) {
+  .section-btn {
+    font-size: 16px;
+  }
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  padding-bottom: 40px;
+}
+@media (max-width: 1199px) {
+  .section-title {
+    font-size: 30px;
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 767px) {
+  .section-title {
+    font-size: 21px;
+    padding-bottom: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hide-767 {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  .show-767 {
+    display: none;
+  }
+}
+@media (min-width: 992px) {
+  .container, .container-lg, .container-md, .container-sm {
+    max-width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    max-width: 1350px;
+  }
+}

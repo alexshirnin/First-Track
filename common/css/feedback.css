@@ -1,0 +1,180 @@
+.feedback {
+  padding: 100px 0 0 0;
+  background: url("../img/bg-img03.svg") no-repeat 50% 0;
+  color: #fff;
+}
+@media (max-width: 1920px) {
+  .feedback {
+    background-size: cover;
+  }
+}
+@media (max-width: 1199px) {
+  .feedback {
+    padding: 60px  0 0 0;
+  }
+}
+@media (max-width: 739px) {
+  .feedback {
+    padding: 30px  0 0 0;
+  }
+}
+.feedback-form input,
+.feedback-form textarea {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  padding: 20px 20px 20px 66px;
+  width: 100%;
+}
+.feedback-form input:focus + .input-ico svg path,
+.feedback-form textarea:focus + .input-ico svg path {
+  fill: #201B60;
+}
+@media (max-width: 576px) {
+  .feedback-form input,
+  .feedback-form textarea {
+    padding-left: 55px;
+  }
+}
+.feedback-form textarea {
+  min-height: 140px;
+}
+.feedback-form--overlay {
+  background: linear-gradient(101.43deg, rgba(255, 255, 255, 0.54) -5.15%, rgba(255, 255, 255, 0.09) 104.36%);
+  -webkit-box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+          box-shadow: 0px 20px 40px rgba(32, 27, 96, 0.35);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 40px 30px;
+  width: 800px;
+  margin: 0 auto 70px;
+}
+@media (max-width: 991px) {
+  .feedback-form--overlay {
+    width: auto;
+  }
+}
+@media (max-width: 576px) {
+  .feedback-form--overlay {
+    padding: 30px 15px;
+  }
+}
+.feedback-form--wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+@media (max-width: 991px) {
+  .feedback-form--wrap {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+.feedback-form--input, .feedback-form--textarea {
+  position: relative;
+  margin: 10px;
+}
+.feedback-form--input .input-ico, .feedback-form--textarea .input-ico {
+  position: absolute;
+  left: 30px;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+@media (max-width: 991px) {
+  .feedback-form--input .input-ico, .feedback-form--textarea .input-ico {
+    top: calc(50% + 3px);
+  }
+}
+@media (max-width: 576px) {
+  .feedback-form--input .input-ico, .feedback-form--textarea .input-ico {
+    left: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .feedback-form--textarea {
+    width: 100%;
+    margin: 0 0 10px 0;
+  }
+}
+.feedback-form--textarea .input-ico {
+  top: 18px;
+  -webkit-transform: none;
+          transform: none;
+}
+.feedback-form--input {
+  width: calc(50% - 20px);
+}
+@media (max-width: 991px) {
+  .feedback-form--input {
+    width: 100%;
+    margin: 0 0 10px 0;
+  }
+}
+.feedback-form .section-title {
+  padding-bottom: 30px;
+}
+.feedback-form--file {
+  margin-bottom: 20px;
+}
+.feedback-form--file-name {
+  cursor: pointer;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 5px 10px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.12;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.feedback-form--file-name .attach-ico {
+  margin-right: 8px;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+}
+.feedback-form--file-name:hover {
+  color: #67D1FF;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.feedback-form--file-name:hover .attach-ico svg path {
+  fill: #67D1FF;
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+@media (max-width: 991px) {
+  .feedback-form--file-name {
+    padding-left: 0;
+  }
+}
+.feedback-form--button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  padding-bottom: 18px;
+}
+.feedback-form--agreement {
+  text-align: center;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+.feedback-form--agreement a {
+  text-decoration: none;
+}
